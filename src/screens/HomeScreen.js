@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { FlatList, Image, SafeAreaView, ScrollView, StyleSheet, TouchableOpacity, View } from 'react-native';
+import { mockBanners, mockBooks } from '../../data/mockData';
 import BookCard from '../components/BookCard';
-import SearchBar from '../components/SearchBar';
 import SectionHeader from '../components/SectionHeader';
+import SearchBar from '../components/SreachBar';
 import { useTheme } from '../context/ThemeContext';
-import { mockBanners, mockBooks } from '../data/mockData';
 
 const HomeScreen = ({ navigation }) => {
   const theme = useTheme();

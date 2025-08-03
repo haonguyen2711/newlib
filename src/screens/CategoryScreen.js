@@ -1,5 +1,5 @@
 import { FlatList, StyleSheet, Text, TouchableOpacity } from 'react-native';
-import { mockCategories } from '../data/mockData';
+import { mockCategories } from '../../data/mockData';
 const CategoryScreen = ({ navigation }) => {
   return (
     <FlatList
